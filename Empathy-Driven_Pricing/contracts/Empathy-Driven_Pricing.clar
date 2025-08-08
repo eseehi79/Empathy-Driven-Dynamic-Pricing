@@ -277,7 +277,6 @@
     })
   )
 )
-
 ;; Social impact tracking - Customer transaction lookup
 (define-map customer-transactions
   { customer: principal }
