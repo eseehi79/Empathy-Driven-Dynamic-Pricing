@@ -141,7 +141,6 @@
     )
   )
 )
-
 ;; Generate empathy factors list for transparency
 (define-private (get-empathy-factors (customer principal))
   (let ((profile (unwrap-panic (map-get? customer-profiles { customer: customer }))))
