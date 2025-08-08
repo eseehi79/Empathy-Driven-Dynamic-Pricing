@@ -105,7 +105,6 @@
     (ok true)
   )
 )
-
 ;; Empathy factor calculation
 (define-private (calculate-empathy-discount (customer principal) (product-id uint))
   (let (
