@@ -80,7 +80,6 @@
     (ok product-id)
   )
 )
-
 ;; Customer profile management
 (define-public (register-customer-profile
   (income-level (string-ascii 10))
