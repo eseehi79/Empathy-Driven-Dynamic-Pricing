@@ -163,7 +163,6 @@
     acc
   )
 )
-
 ;; Main pricing function
 (define-public (get-empathy-price (customer principal) (product-id uint))
   (let (
