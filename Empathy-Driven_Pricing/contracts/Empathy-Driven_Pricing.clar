@@ -303,7 +303,6 @@
 (define-read-only (get-customer-transactions (customer principal))
   (map-get? customer-transactions { customer: customer })
 )
-
 ;; Contract initialization
 (begin
   ;; Add some sample essential products
