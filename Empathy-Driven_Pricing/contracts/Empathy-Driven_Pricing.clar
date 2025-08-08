@@ -205,7 +205,6 @@
     )
   )
 )
-
 ;; Update customer loyalty and first-time status
 (define-private (update-customer-status (customer principal))
   (let ((current-profile (unwrap-panic (map-get? customer-profiles { customer: customer }))))
